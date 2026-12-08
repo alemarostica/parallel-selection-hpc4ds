@@ -1,0 +1,416 @@
+ 10:16:35 up  2:02,  1 user,  load average: 0.58, 1.33, 1.07
+### k=0 | seq | rep=1
+n=400000000   k=0   generate=2.148 s
+k-th smallest = 20  (5.564 s)
+### k=0 | -p mom | rep=1
+n=400000000  ranks=1  threads/rank=1  pivot=mom  k=0  generate=2.031 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 20   (7 rounds, 0 rebalances, 23.703 s)
+verify (distributed): 0 elements < 20, 1 equal, k=0  -> OK
+### k=0 | -p rand | rep=1
+n=400000000  ranks=1  threads/rank=1  pivot=rand  k=0  generate=1.951 s
+memory per rank: ~1526 MB data + ~0 MB scratch (+ runtime)
+k-th smallest = 20   (8 rounds, 0 rebalances, 8.498 s)
+verify (distributed): 0 elements < 20, 1 equal, k=0  -> OK
+### k=0 | -p fr | rep=1
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=0  generate=2.053 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 20   (1 rounds, 0 rebalances, 0.824 s)
+verify (distributed): 0 elements < 20, 1 equal, k=0  -> OK
+### k=0 | -p fr -R | rep=1
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=0  generate=2.086 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 20   (1 rounds, 0 rebalances, 1.242 s)
+verify (distributed): 0 elements < 20, 1 equal, k=0  -> OK
+### k=4000000 | seq | rep=1
+n=400000000   k=4000000   generate=2.025 s
+k-th smallest = 21468868  (5.543 s)
+### k=4000000 | -p mom | rep=1
+n=400000000  ranks=1  threads/rank=1  pivot=mom  k=4000000  generate=2.065 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 21468868   (7 rounds, 0 rebalances, 23.791 s)
+verify (distributed): 3999999 elements < 21468868, 2 equal, k=4000000  -> OK
+### k=4000000 | -p rand | rep=1
+n=400000000  ranks=1  threads/rank=1  pivot=rand  k=4000000  generate=2.073 s
+memory per rank: ~1526 MB data + ~0 MB scratch (+ runtime)
+k-th smallest = 21468868   (8 rounds, 0 rebalances, 8.649 s)
+verify (distributed): 3999999 elements < 21468868, 2 equal, k=4000000  -> OK
+### k=4000000 | -p fr | rep=1
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=4000000  generate=2.071 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 21468868   (2 rounds, 0 rebalances, 0.917 s)
+verify (distributed): 3999999 elements < 21468868, 2 equal, k=4000000  -> OK
+### k=4000000 | -p fr -R | rep=1
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=4000000  generate=2.031 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 21468868   (2 rounds, 0 rebalances, 1.232 s)
+verify (distributed): 3999999 elements < 21468868, 2 equal, k=4000000  -> OK
+### k=40000000 | seq | rep=1
+n=400000000   k=40000000   generate=2.005 s
+k-th smallest = 214766567  (6.356 s)
+### k=40000000 | -p mom | rep=1
+n=400000000  ranks=1  threads/rank=1  pivot=mom  k=40000000  generate=2.001 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 214766567   (7 rounds, 0 rebalances, 23.705 s)
+verify (distributed): 40000000 elements < 214766567, 1 equal, k=40000000  -> OK
+### k=40000000 | -p rand | rep=1
+n=400000000  ranks=1  threads/rank=1  pivot=rand  k=40000000  generate=1.977 s
+memory per rank: ~1526 MB data + ~0 MB scratch (+ runtime)
+k-th smallest = 214766567   (7 rounds, 0 rebalances, 8.258 s)
+verify (distributed): 40000000 elements < 214766567, 1 equal, k=40000000  -> OK
+### k=40000000 | -p fr | rep=1
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=40000000  generate=1.986 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 214766567   (2 rounds, 0 rebalances, 1.611 s)
+verify (distributed): 40000000 elements < 214766567, 1 equal, k=40000000  -> OK
+### k=40000000 | -p fr -R | rep=1
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=40000000  generate=2.008 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 214766567   (2 rounds, 0 rebalances, 1.254 s)
+verify (distributed): 40000000 elements < 214766567, 1 equal, k=40000000  -> OK
+### k=200000000 | seq | rep=1
+n=400000000   k=200000000   generate=1.980 s
+k-th smallest = 1073776088  (7.677 s)
+### k=200000000 | -p mom | rep=1
+n=400000000  ranks=1  threads/rank=1  pivot=mom  k=200000000  generate=2.009 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 1073776088   (7 rounds, 0 rebalances, 23.450 s)
+verify (distributed): 200000000 elements < 1073776088, 1 equal, k=200000000  -> OK
+### k=200000000 | -p rand | rep=1
+n=400000000  ranks=1  threads/rank=1  pivot=rand  k=200000000  generate=2.035 s
+memory per rank: ~1526 MB data + ~0 MB scratch (+ runtime)
+k-th smallest = 1073776088   (6 rounds, 0 rebalances, 8.004 s)
+verify (distributed): 200000000 elements < 1073776088, 1 equal, k=200000000  -> OK
+### k=200000000 | -p fr | rep=1
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=200000000  generate=2.117 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 1073776088   (2 rounds, 0 rebalances, 4.436 s)
+verify (distributed): 200000000 elements < 1073776088, 1 equal, k=200000000  -> OK
+### k=200000000 | -p fr -R | rep=1
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=200000000  generate=2.091 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 1073776088   (2 rounds, 0 rebalances, 1.239 s)
+verify (distributed): 200000000 elements < 1073776088, 1 equal, k=200000000  -> OK
+### k=360000000 | seq | rep=1
+n=400000000   k=360000000   generate=2.038 s
+k-th smallest = 1932723646  (4.580 s)
+### k=360000000 | -p mom | rep=1
+n=400000000  ranks=1  threads/rank=1  pivot=mom  k=360000000  generate=2.022 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 1932723646   (7 rounds, 0 rebalances, 24.645 s)
+verify (distributed): 360000000 elements < 1932723646, 1 equal, k=360000000  -> OK
+### k=360000000 | -p rand | rep=1
+n=400000000  ranks=1  threads/rank=1  pivot=rand  k=360000000  generate=2.509 s
+memory per rank: ~1526 MB data + ~0 MB scratch (+ runtime)
+k-th smallest = 1932723646   (7 rounds, 0 rebalances, 9.336 s)
+verify (distributed): 360000000 elements < 1932723646, 1 equal, k=360000000  -> OK
+### k=360000000 | -p fr | rep=1
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=360000000  generate=1.992 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 1932723646   (2 rounds, 0 rebalances, 1.551 s)
+verify (distributed): 360000000 elements < 1932723646, 1 equal, k=360000000  -> OK
+### k=360000000 | -p fr -R | rep=1
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=360000000  generate=1.992 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 1932723646   (2 rounds, 0 rebalances, 1.243 s)
+verify (distributed): 360000000 elements < 1932723646, 1 equal, k=360000000  -> OK
+### k=399999999 | seq | rep=1
+n=400000000   k=399999999   generate=2.000 s
+k-th smallest = 2147483643  (3.413 s)
+### k=399999999 | -p mom | rep=1
+n=400000000  ranks=1  threads/rank=1  pivot=mom  k=399999999  generate=2.009 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 2147483643   (7 rounds, 0 rebalances, 23.840 s)
+verify (distributed): 399999999 elements < 2147483643, 1 equal, k=399999999  -> OK
+### k=399999999 | -p rand | rep=1
+n=400000000  ranks=1  threads/rank=1  pivot=rand  k=399999999  generate=2.174 s
+memory per rank: ~1526 MB data + ~0 MB scratch (+ runtime)
+k-th smallest = 2147483643   (7 rounds, 0 rebalances, 9.094 s)
+verify (distributed): 399999999 elements < 2147483643, 1 equal, k=399999999  -> OK
+### k=399999999 | -p fr | rep=1
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=399999999  generate=2.019 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 2147483643   (1 rounds, 0 rebalances, 0.743 s)
+verify (distributed): 399999999 elements < 2147483643, 1 equal, k=399999999  -> OK
+### k=399999999 | -p fr -R | rep=1
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=399999999  generate=2.017 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 2147483643   (1 rounds, 0 rebalances, 1.150 s)
+verify (distributed): 399999999 elements < 2147483643, 1 equal, k=399999999  -> OK
+### k=0 | seq | rep=2
+n=400000000   k=0   generate=2.087 s
+k-th smallest = 20  (5.257 s)
+### k=0 | -p mom | rep=2
+n=400000000  ranks=1  threads/rank=1  pivot=mom  k=0  generate=2.026 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 20   (7 rounds, 0 rebalances, 23.681 s)
+verify (distributed): 0 elements < 20, 1 equal, k=0  -> OK
+### k=0 | -p rand | rep=2
+n=400000000  ranks=1  threads/rank=1  pivot=rand  k=0  generate=2.111 s
+memory per rank: ~1526 MB data + ~0 MB scratch (+ runtime)
+k-th smallest = 20   (8 rounds, 0 rebalances, 8.361 s)
+verify (distributed): 0 elements < 20, 1 equal, k=0  -> OK
+### k=0 | -p fr | rep=2
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=0  generate=2.000 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 20   (1 rounds, 0 rebalances, 0.789 s)
+verify (distributed): 0 elements < 20, 1 equal, k=0  -> OK
+### k=0 | -p fr -R | rep=2
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=0  generate=1.990 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 20   (1 rounds, 0 rebalances, 1.159 s)
+verify (distributed): 0 elements < 20, 1 equal, k=0  -> OK
+### k=4000000 | seq | rep=2
+n=400000000   k=4000000   generate=2.013 s
+k-th smallest = 21468868  (5.384 s)
+### k=4000000 | -p mom | rep=2
+n=400000000  ranks=1  threads/rank=1  pivot=mom  k=4000000  generate=2.020 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 21468868   (7 rounds, 0 rebalances, 23.825 s)
+verify (distributed): 3999999 elements < 21468868, 2 equal, k=4000000  -> OK
+### k=4000000 | -p rand | rep=2
+n=400000000  ranks=1  threads/rank=1  pivot=rand  k=4000000  generate=2.002 s
+memory per rank: ~1526 MB data + ~0 MB scratch (+ runtime)
+k-th smallest = 21468868   (8 rounds, 0 rebalances, 8.243 s)
+verify (distributed): 3999999 elements < 21468868, 2 equal, k=4000000  -> OK
+### k=4000000 | -p fr | rep=2
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=4000000  generate=2.016 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 21468868   (2 rounds, 0 rebalances, 0.889 s)
+verify (distributed): 3999999 elements < 21468868, 2 equal, k=4000000  -> OK
+### k=4000000 | -p fr -R | rep=2
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=4000000  generate=2.009 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 21468868   (2 rounds, 0 rebalances, 1.325 s)
+verify (distributed): 3999999 elements < 21468868, 2 equal, k=4000000  -> OK
+### k=40000000 | seq | rep=2
+n=400000000   k=40000000   generate=2.079 s
+k-th smallest = 214766567  (6.917 s)
+### k=40000000 | -p mom | rep=2
+n=400000000  ranks=1  threads/rank=1  pivot=mom  k=40000000  generate=2.014 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 214766567   (7 rounds, 0 rebalances, 24.177 s)
+verify (distributed): 40000000 elements < 214766567, 1 equal, k=40000000  -> OK
+### k=40000000 | -p rand | rep=2
+n=400000000  ranks=1  threads/rank=1  pivot=rand  k=40000000  generate=2.012 s
+memory per rank: ~1526 MB data + ~0 MB scratch (+ runtime)
+k-th smallest = 214766567   (7 rounds, 0 rebalances, 8.262 s)
+verify (distributed): 40000000 elements < 214766567, 1 equal, k=40000000  -> OK
+### k=40000000 | -p fr | rep=2
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=40000000  generate=1.986 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 214766567   (2 rounds, 0 rebalances, 1.593 s)
+verify (distributed): 40000000 elements < 214766567, 1 equal, k=40000000  -> OK
+### k=40000000 | -p fr -R | rep=2
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=40000000  generate=1.972 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 214766567   (2 rounds, 0 rebalances, 1.253 s)
+verify (distributed): 40000000 elements < 214766567, 1 equal, k=40000000  -> OK
+### k=200000000 | seq | rep=2
+n=400000000   k=200000000   generate=2.010 s
+k-th smallest = 1073776088  (7.632 s)
+### k=200000000 | -p mom | rep=2
+n=400000000  ranks=1  threads/rank=1  pivot=mom  k=200000000  generate=1.994 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 1073776088   (7 rounds, 0 rebalances, 24.004 s)
+verify (distributed): 200000000 elements < 1073776088, 1 equal, k=200000000  -> OK
+### k=200000000 | -p rand | rep=2
+n=400000000  ranks=1  threads/rank=1  pivot=rand  k=200000000  generate=2.145 s
+memory per rank: ~1526 MB data + ~0 MB scratch (+ runtime)
+k-th smallest = 1073776088   (6 rounds, 0 rebalances, 8.506 s)
+verify (distributed): 200000000 elements < 1073776088, 1 equal, k=200000000  -> OK
+### k=200000000 | -p fr | rep=2
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=200000000  generate=2.014 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 1073776088   (2 rounds, 0 rebalances, 4.520 s)
+verify (distributed): 200000000 elements < 1073776088, 1 equal, k=200000000  -> OK
+### k=200000000 | -p fr -R | rep=2
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=200000000  generate=2.139 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 1073776088   (2 rounds, 0 rebalances, 1.251 s)
+verify (distributed): 200000000 elements < 1073776088, 1 equal, k=200000000  -> OK
+### k=360000000 | seq | rep=2
+n=400000000   k=360000000   generate=2.097 s
+k-th smallest = 1932723646  (4.388 s)
+### k=360000000 | -p mom | rep=2
+n=400000000  ranks=1  threads/rank=1  pivot=mom  k=360000000  generate=2.038 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 1932723646   (7 rounds, 0 rebalances, 23.536 s)
+verify (distributed): 360000000 elements < 1932723646, 1 equal, k=360000000  -> OK
+### k=360000000 | -p rand | rep=2
+n=400000000  ranks=1  threads/rank=1  pivot=rand  k=360000000  generate=1.997 s
+memory per rank: ~1526 MB data + ~0 MB scratch (+ runtime)
+k-th smallest = 1932723646   (7 rounds, 0 rebalances, 8.802 s)
+verify (distributed): 360000000 elements < 1932723646, 1 equal, k=360000000  -> OK
+### k=360000000 | -p fr | rep=2
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=360000000  generate=2.004 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 1932723646   (2 rounds, 0 rebalances, 1.599 s)
+verify (distributed): 360000000 elements < 1932723646, 1 equal, k=360000000  -> OK
+### k=360000000 | -p fr -R | rep=2
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=360000000  generate=1.985 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 1932723646   (2 rounds, 0 rebalances, 1.254 s)
+verify (distributed): 360000000 elements < 1932723646, 1 equal, k=360000000  -> OK
+### k=399999999 | seq | rep=2
+n=400000000   k=399999999   generate=1.998 s
+k-th smallest = 2147483643  (3.364 s)
+### k=399999999 | -p mom | rep=2
+n=400000000  ranks=1  threads/rank=1  pivot=mom  k=399999999  generate=2.007 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 2147483643   (7 rounds, 0 rebalances, 24.594 s)
+verify (distributed): 399999999 elements < 2147483643, 1 equal, k=399999999  -> OK
+### k=399999999 | -p rand | rep=2
+n=400000000  ranks=1  threads/rank=1  pivot=rand  k=399999999  generate=2.240 s
+memory per rank: ~1526 MB data + ~0 MB scratch (+ runtime)
+k-th smallest = 2147483643   (7 rounds, 0 rebalances, 9.540 s)
+verify (distributed): 399999999 elements < 2147483643, 1 equal, k=399999999  -> OK
+### k=399999999 | -p fr | rep=2
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=399999999  generate=2.033 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 2147483643   (1 rounds, 0 rebalances, 0.805 s)
+verify (distributed): 399999999 elements < 2147483643, 1 equal, k=399999999  -> OK
+### k=399999999 | -p fr -R | rep=2
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=399999999  generate=2.017 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 2147483643   (1 rounds, 0 rebalances, 1.146 s)
+verify (distributed): 399999999 elements < 2147483643, 1 equal, k=399999999  -> OK
+### k=0 | seq | rep=3
+n=400000000   k=0   generate=2.011 s
+k-th smallest = 20  (5.060 s)
+### k=0 | -p mom | rep=3
+n=400000000  ranks=1  threads/rank=1  pivot=mom  k=0  generate=2.045 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 20   (7 rounds, 0 rebalances, 24.094 s)
+verify (distributed): 0 elements < 20, 1 equal, k=0  -> OK
+### k=0 | -p rand | rep=3
+n=400000000  ranks=1  threads/rank=1  pivot=rand  k=0  generate=2.049 s
+memory per rank: ~1526 MB data + ~0 MB scratch (+ runtime)
+k-th smallest = 20   (8 rounds, 0 rebalances, 8.745 s)
+verify (distributed): 0 elements < 20, 1 equal, k=0  -> OK
+### k=0 | -p fr | rep=3
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=0  generate=2.057 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 20   (1 rounds, 0 rebalances, 0.796 s)
+verify (distributed): 0 elements < 20, 1 equal, k=0  -> OK
+### k=0 | -p fr -R | rep=3
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=0  generate=2.110 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 20   (1 rounds, 0 rebalances, 1.382 s)
+verify (distributed): 0 elements < 20, 1 equal, k=0  -> OK
+### k=4000000 | seq | rep=3
+n=400000000   k=4000000   generate=2.021 s
+k-th smallest = 21468868  (5.541 s)
+### k=4000000 | -p mom | rep=3
+n=400000000  ranks=1  threads/rank=1  pivot=mom  k=4000000  generate=2.039 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 21468868   (7 rounds, 0 rebalances, 24.453 s)
+verify (distributed): 3999999 elements < 21468868, 2 equal, k=4000000  -> OK
+### k=4000000 | -p rand | rep=3
+n=400000000  ranks=1  threads/rank=1  pivot=rand  k=4000000  generate=2.036 s
+memory per rank: ~1526 MB data + ~0 MB scratch (+ runtime)
+k-th smallest = 21468868   (8 rounds, 0 rebalances, 8.492 s)
+verify (distributed): 3999999 elements < 21468868, 2 equal, k=4000000  -> OK
+### k=4000000 | -p fr | rep=3
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=4000000  generate=2.102 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 21468868   (2 rounds, 0 rebalances, 1.005 s)
+verify (distributed): 3999999 elements < 21468868, 2 equal, k=4000000  -> OK
+### k=4000000 | -p fr -R | rep=3
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=4000000  generate=2.108 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 21468868   (2 rounds, 0 rebalances, 1.256 s)
+verify (distributed): 3999999 elements < 21468868, 2 equal, k=4000000  -> OK
+### k=40000000 | seq | rep=3
+n=400000000   k=40000000   generate=2.060 s
+k-th smallest = 214766567  (6.401 s)
+### k=40000000 | -p mom | rep=3
+n=400000000  ranks=1  threads/rank=1  pivot=mom  k=40000000  generate=2.048 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 214766567   (7 rounds, 0 rebalances, 23.981 s)
+verify (distributed): 40000000 elements < 214766567, 1 equal, k=40000000  -> OK
+### k=40000000 | -p rand | rep=3
+n=400000000  ranks=1  threads/rank=1  pivot=rand  k=40000000  generate=2.034 s
+memory per rank: ~1526 MB data + ~0 MB scratch (+ runtime)
+k-th smallest = 214766567   (7 rounds, 0 rebalances, 8.366 s)
+verify (distributed): 40000000 elements < 214766567, 1 equal, k=40000000  -> OK
+### k=40000000 | -p fr | rep=3
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=40000000  generate=2.035 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 214766567   (2 rounds, 0 rebalances, 1.627 s)
+verify (distributed): 40000000 elements < 214766567, 1 equal, k=40000000  -> OK
+### k=40000000 | -p fr -R | rep=3
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=40000000  generate=2.029 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 214766567   (2 rounds, 0 rebalances, 1.272 s)
+verify (distributed): 40000000 elements < 214766567, 1 equal, k=40000000  -> OK
+### k=200000000 | seq | rep=3
+n=400000000   k=200000000   generate=2.249 s
+k-th smallest = 1073776088  (8.091 s)
+### k=200000000 | -p mom | rep=3
+n=400000000  ranks=1  threads/rank=1  pivot=mom  k=200000000  generate=2.077 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 1073776088   (7 rounds, 0 rebalances, 24.198 s)
+verify (distributed): 200000000 elements < 1073776088, 1 equal, k=200000000  -> OK
+### k=200000000 | -p rand | rep=3
+n=400000000  ranks=1  threads/rank=1  pivot=rand  k=200000000  generate=2.037 s
+memory per rank: ~1526 MB data + ~0 MB scratch (+ runtime)
+k-th smallest = 1073776088   (6 rounds, 0 rebalances, 8.084 s)
+verify (distributed): 200000000 elements < 1073776088, 1 equal, k=200000000  -> OK
+### k=200000000 | -p fr | rep=3
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=200000000  generate=2.051 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 1073776088   (2 rounds, 0 rebalances, 4.615 s)
+verify (distributed): 200000000 elements < 1073776088, 1 equal, k=200000000  -> OK
+### k=200000000 | -p fr -R | rep=3
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=200000000  generate=2.149 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 1073776088   (2 rounds, 0 rebalances, 1.301 s)
+verify (distributed): 200000000 elements < 1073776088, 1 equal, k=200000000  -> OK
+### k=360000000 | seq | rep=3
+n=400000000   k=360000000   generate=2.013 s
+k-th smallest = 1932723646  (4.437 s)
+### k=360000000 | -p mom | rep=3
+n=400000000  ranks=1  threads/rank=1  pivot=mom  k=360000000  generate=2.045 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 1932723646   (7 rounds, 0 rebalances, 23.864 s)
+verify (distributed): 360000000 elements < 1932723646, 1 equal, k=360000000  -> OK
+### k=360000000 | -p rand | rep=3
+n=400000000  ranks=1  threads/rank=1  pivot=rand  k=360000000  generate=2.041 s
+memory per rank: ~1526 MB data + ~0 MB scratch (+ runtime)
+k-th smallest = 1932723646   (7 rounds, 0 rebalances, 9.000 s)
+verify (distributed): 360000000 elements < 1932723646, 1 equal, k=360000000  -> OK
+### k=360000000 | -p fr | rep=3
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=360000000  generate=2.027 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 1932723646   (2 rounds, 0 rebalances, 1.566 s)
+verify (distributed): 360000000 elements < 1932723646, 1 equal, k=360000000  -> OK
+### k=360000000 | -p fr -R | rep=3
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=360000000  generate=2.028 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 1932723646   (2 rounds, 0 rebalances, 1.266 s)
+verify (distributed): 360000000 elements < 1932723646, 1 equal, k=360000000  -> OK
+### k=399999999 | seq | rep=3
+n=400000000   k=399999999   generate=2.053 s
+k-th smallest = 2147483643  (3.408 s)
+### k=399999999 | -p mom | rep=3
+n=400000000  ranks=1  threads/rank=1  pivot=mom  k=399999999  generate=2.119 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 2147483643   (7 rounds, 0 rebalances, 24.725 s)
+verify (distributed): 399999999 elements < 2147483643, 1 equal, k=399999999  -> OK
+### k=399999999 | -p rand | rep=3
+n=400000000  ranks=1  threads/rank=1  pivot=rand  k=399999999  generate=2.048 s
+memory per rank: ~1526 MB data + ~0 MB scratch (+ runtime)
+k-th smallest = 2147483643   (7 rounds, 0 rebalances, 8.648 s)
+verify (distributed): 399999999 elements < 2147483643, 1 equal, k=399999999  -> OK
+### k=399999999 | -p fr | rep=3
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=399999999  generate=2.086 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 2147483643   (1 rounds, 0 rebalances, 0.748 s)
+verify (distributed): 399999999 elements < 2147483643, 1 equal, k=399999999  -> OK
+### k=399999999 | -p fr -R | rep=3
+n=400000000  ranks=1  threads/rank=1  pivot=fr  k=399999999  generate=2.071 s
+memory per rank: ~1526 MB data + ~53 MB scratch (+ runtime)
+k-th smallest = 2147483643   (1 rounds, 0 rebalances, 1.220 s)
+verify (distributed): 399999999 elements < 2147483643, 1 equal, k=399999999  -> OK
+ 10:34:16 up  2:20,  1 user,  load average: 1.36, 1.38, 1.24

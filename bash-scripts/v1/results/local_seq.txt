@@ -1,0 +1,40 @@
+### N=100000000 rep=1
+n=100000000   k=50000000   generate=0.512 s
+k-th smallest = 1073768981  (2.381 s)
+### N=100000000 rep=2
+n=100000000   k=50000000   generate=0.493 s
+k-th smallest = 1073768981  (2.311 s)
+### N=100000000 rep=3
+n=100000000   k=50000000   generate=0.539 s
+k-th smallest = 1073768981  (2.312 s)
+### N=200000000 rep=1
+n=200000000   k=100000000   generate=1.009 s
+k-th smallest = 1073736935  (4.185 s)
+### N=200000000 rep=2
+n=200000000   k=100000000   generate=0.991 s
+k-th smallest = 1073736935  (4.329 s)
+### N=200000000 rep=3
+n=200000000   k=100000000   generate=1.052 s
+k-th smallest = 1073736935  (4.257 s)
+### N=400000000 rep=1
+n=400000000   k=200000000   generate=2.013 s
+k-th smallest = 1073776088  (7.883 s)
+### N=400000000 rep=2
+n=400000000   k=200000000   generate=2.062 s
+k-th smallest = 1073776088  (7.969 s)
+### N=400000000 rep=3
+n=400000000   k=200000000   generate=2.007 s
+k-th smallest = 1073776088  (7.985 s)
+### N=800000000 rep=1
+n=800000000   k=400000000   generate=3.994 s
+k-th smallest = 1073774592  (17.780 s)
+### N=800000000 rep=2
+n=800000000   k=400000000   generate=4.025 s
+k-th smallest = 1073774592  (17.530 s)
+### N=800000000 rep=3
+n=800000000   k=400000000   generate=4.005 s
+k-th smallest = 1073774592  (17.674 s)
+### N=100000000 verify
+n=100000000   k=50000000   generate=0.554 s
+k-th smallest = 1073768981  (2.318 s)
+verify: OK (qsort says 1073768981)
