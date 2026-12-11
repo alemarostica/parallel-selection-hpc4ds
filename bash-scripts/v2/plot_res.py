@@ -105,7 +105,7 @@ save(fig,"1_rounds")
 # 2. time against N (16 ranks x 4 threads)
 
 size = parse("cfg_size.txt")
-lines("2_size", "Time against N (16 ranks x 4 threads)", [2e8,2e9,2e10],{m: [stats(size,m,f"N={n}") for n in ("2e8","2e9","2e10")] for m in MODES}, "N")
+lines("2_size", "Time against N (16 ranks x 4 threads)", [2e8,2e9,2e10,2e11],{m: [stats(size,m,f"N={n}") for n in ("2e8","2e9","2e10","2e11")] for m in MODES}, "N")
 
 # 3. strong scaling
 
@@ -130,7 +130,7 @@ bars("6_sample", "FR sample size (N=2e10)", ticks, {m: [stats(runs, m, f"sample=
 
 # 7. ranks x threads
 
-layouts = ["16x1","8x2","4x4","2x8","1x16"]
+layouts = ["16x1","8x2","4x4","2x8"]
 by_label("7_layout", "Ranks x threads per node (N=2.4e11, 16 nodes)", "cfg_layout.txt", [f"layout={x}" for x in layouts], layouts)
 
 # 8. switch size
@@ -145,3 +145,10 @@ nodes = [1,2,4,8,16]
 lines("9_weak", "Weak scaling, 1.5e10 elements per node", nodes, {m: [stats(weak,m,f"nodes={n}") for n in nodes] for m in MODES}, "nodes", ideal="weak")
 
 print("plots written to", OUT)
+
+# 10. weak scaling of frR: default sample vs -f 250000 (same job, same nodes)
+
+weakf = parse("cfg_weakf.txt")
+lines("10_weak_sample", "Weak scaling of frR, effect of the sample size", nodes,
+      {leg: [stats(weakf,"frR",f"nodes={n} f={f}") for n in nodes] for leg,f in (("default sample","default"),("-f 250000","250000"))},
+      "nodes", ideal="weak")
