@@ -1,0 +1,1311 @@
+### sample=- | pivot=mom | rep=1
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=mom  k=10000000000  generate=1.485 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1073738662 keep=R -> N=10000070619 (50.0%) imbalance=1.00  6544.3 ms
+  round  2: N=10000070619 B=33 pivot=1610014412 keep=L -> N=4994466273 (49.9%) imbalance=1.00  3915.8 ms
+  round  3: N=4994466273 B=33 pivot=1341935008 keep=L -> N=2497773468 (50.0%) imbalance=1.00  1510.2 ms
+  round  4: N=2497773468 B=31 pivot=1208098654 keep=L -> N=1251329713 (50.1%) imbalance=1.00  752.9 ms
+  round  5: N=1251329713 B=31 pivot=1140983449 keep=L -> N=626240498 (50.0%) imbalance=1.00  390.9 ms
+  round  6: N=626240498 B=29 pivot=1107429943 keep=L -> N=313765576 (50.1%) imbalance=1.00  207.7 ms
+  round  7: N=313765576 B=29 pivot=1090599183 keep=L -> N=157014733 (50.0%) imbalance=1.00  126.1 ms
+  round  8: N=157014733 B=27 pivot=1082185249 keep=L -> N=78662070 (50.1%) imbalance=1.00  72.6 ms
+  round  9: N=78662070 B=27 pivot=1077963944 keep=L -> N=39345711 (50.0%) imbalance=1.00  43.4 ms
+  round 10: N=39345711 B=25 pivot=1075855010 keep=L -> N=19705638 (50.1%) imbalance=1.00  28.9 ms
+  round 11: N=19705638 B=25 pivot=1074797179 keep=L -> N=9858681 (50.0%) imbalance=1.00  15.4 ms
+  round 12: N=9858681 B=23 pivot=1074269533 keep=L -> N=4941884 (50.1%) imbalance=1.00  20.5 ms
+  round 13: N=4941884 B=23 pivot=1074004174 keep=L -> N=2471212 (50.0%) imbalance=1.00  14.6 ms
+  gathered 2471212 elements on rank 0, k=70619
+k-th smallest = 1073746206   (13 rounds, 0 rebalances, 13.672 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=- | pivot=rand | rep=1
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=rand  k=10000000000  generate=1.439 s
+memory per rank: ~4768 MB data + ~0 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1073520244 keep=R -> N=10002103235 (50.0%) imbalance=1.00  2473.6 ms
+  round  2: N=10002103235 B=33 pivot=1637089098 keep=L -> N=5248647895 (52.5%) imbalance=1.00  1080.3 ms
+  round  3: N=5248647895 B=33 pivot=1348805811 keep=L -> N=2563788773 (48.8%) imbalance=1.00  558.7 ms
+  round  4: N=2563788773 B=31 pivot=1205955868 keep=L -> N=1233406899 (48.1%) imbalance=1.00  259.3 ms
+  round  5: N=1233406899 B=31 pivot=1133401531 keep=L -> N=557664047 (45.2%) imbalance=1.00  124.8 ms
+  round  6: N=557664047 B=29 pivot=1099240242 keep=L -> N=239516659 (42.9%) imbalance=1.00  60.8 ms
+  round  7: N=239516659 B=27 pivot=1086449857 keep=L -> N=120408728 (50.3%) imbalance=1.00  25.2 ms
+  round  8: N=120408728 B=27 pivot=1079635972 keep=L -> N=56954781 (47.3%) imbalance=1.00  12.7 ms
+  round  9: N=56954781 B=25 pivot=1076890410 keep=L -> N=31382681 (55.1%) imbalance=1.00  7.5 ms
+  round 10: N=31382681 B=25 pivot=1075305042 keep=L -> N=16619034 (53.0%) imbalance=1.00  3.3 ms
+  round 11: N=16619034 B=23 pivot=1074328255 keep=L -> N=7520343 (45.3%) imbalance=1.00  1.8 ms
+  round 12: N=7520343 B=23 pivot=1073932295 keep=L -> N=3835958 (51.0%) imbalance=1.00  0.9 ms
+  gathered 3835958 elements on rank 0, k=2103235
+k-th smallest = 1073746206   (12 rounds, 0 rebalances, 4.658 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=default | pivot=fr | rep=1
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.284 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1068908230 keep=M -> N=103459416 (0.5%) imbalance=1.00  2698.1 ms
+           fr: s=3684016 draw 26 ms, allgather 74 ms, select 48 ms, partition 2081 ms
+  round  2: N=103459416 B=27 pivot=1073609439 keep=M -> N=2677294 (2.6%) imbalance=1.01  47.4 ms
+           fr: s=110183 draw 1 ms, allgather 21 ms, select 1 ms, partition 22 ms
+  gathered 2677294 elements on rank 0, k=1273658
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 2.773 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=default | pivot=frR | rep=1
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.734 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1068908230 keep=M -> N=103459416 (0.5%) imbalance=1.00  1446.3 ms
+           fr: s=3684016 draw 56 ms, allgather 574 ms, select 48 ms, partition 655 ms
+  round  2: N=103459416 B=27 pivot=1073624743 keep=M -> N=2697164 (2.6%) imbalance=1.01  13.7 ms
+           fr: s=110183 draw 1 ms, allgather 1 ms, select 2 ms, partition 9 ms
+  gathered 2697164 elements on rank 0, k=1130715
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 1.705 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=250000 | pivot=fr | rep=1
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.400 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1055556373 keep=M -> N=383672004 (1.9%) imbalance=1.00  2702.0 ms
+           fr: s=250000 draw 2 ms, allgather 115 ms, select 3 ms, partition 2509 ms
+  round  2: N=383672004 B=29 pivot=1073310268 keep=M -> N=6847856 (1.8%) imbalance=1.00  104.5 ms
+           fr: s=249992 draw 2 ms, allgather 31 ms, select 3 ms, partition 49 ms
+  round  3: N=6847856 B=23 pivot=1073741330 keep=M -> N=110688 (1.6%) imbalance=1.01  15.1 ms
+           fr: s=249991 draw 2 ms, allgather 4 ms, select 3 ms, partition 1 ms
+  gathered 110688 elements on rank 0, k=45715
+k-th smallest = 1073746206   (3 rounds, 0 rebalances, 2.824 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=250000 | pivot=frR | rep=1
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.279 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1055556373 keep=M -> N=383672004 (1.9%) imbalance=1.00  926.6 ms
+           fr: s=250000 draw 2 ms, allgather 127 ms, select 3 ms, partition 493 ms
+  round  2: N=383672004 B=29 pivot=1073412155 keep=M -> N=6881206 (1.8%) imbalance=1.00  38.2 ms
+           fr: s=249992 draw 2 ms, allgather 13 ms, select 2 ms, partition 22 ms
+  round  3: N=6881206 B=23 pivot=1073740313 keep=M -> N=105686 (1.5%) imbalance=1.02  16.5 ms
+           fr: s=249994 draw 1 ms, allgather 7 ms, select 3 ms, partition 5 ms
+  gathered 105686 elements on rank 0, k=55200
+k-th smallest = 1073746206   (3 rounds, 0 rebalances, 0.993 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=500000 | pivot=fr | rep=1
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.354 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1060814932 keep=M -> N=273686846 (1.4%) imbalance=1.00  2896.3 ms
+           fr: s=500000 draw 4 ms, allgather 318 ms, select 6 ms, partition 2107 ms
+  round  2: N=273686846 B=29 pivot=1073548057 keep=M -> N=3409121 (1.2%) imbalance=1.01  76.7 ms
+           fr: s=499994 draw 3 ms, allgather 24 ms, select 7 ms, partition 35 ms
+  gathered 3409121 elements on rank 0, k=1845158
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 3.214 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=500000 | pivot=frR | rep=1
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.591 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1060814932 keep=M -> N=273686846 (1.4%) imbalance=1.00  1180.3 ms
+           fr: s=500000 draw 4 ms, allgather 325 ms, select 6 ms, partition 794 ms
+  round  2: N=273686846 B=29 pivot=1073560742 keep=M -> N=3386330 (1.2%) imbalance=1.00  32.8 ms
+           fr: s=499994 draw 4 ms, allgather 9 ms, select 7 ms, partition 9 ms
+  gathered 3386330 elements on rank 0, k=1727037
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 1.466 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=1000000 | pivot=fr | rep=1
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.434 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1065009743 keep=M -> N=195316635 (1.0%) imbalance=1.00  2758.8 ms
+           fr: s=1000000 draw 7 ms, allgather 35 ms, select 10 ms, partition 2091 ms
+  round  2: N=195316635 B=27 pivot=1073649636 keep=M -> N=1700359 (0.9%) imbalance=1.01  83.3 ms
+           fr: s=999992 draw 7 ms, allgather 31 ms, select 12 ms, partition 27 ms
+  gathered 1700359 elements on rank 0, k=899262
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 2.872 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=1000000 | pivot=frR | rep=1
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.515 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1065009743 keep=M -> N=195316635 (1.0%) imbalance=1.00  948.5 ms
+           fr: s=1000000 draw 7 ms, allgather 175 ms, select 10 ms, partition 592 ms
+  round  2: N=195316635 B=27 pivot=1073635381 keep=M -> N=1717541 (0.9%) imbalance=1.01  82.7 ms
+           fr: s=999992 draw 7 ms, allgather 43 ms, select 13 ms, partition 8 ms
+  gathered 1717541 elements on rank 0, k=1031574
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 1.054 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=2000000 | pivot=fr | rep=1
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.594 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1067254302 keep=M -> N=139533674 (0.7%) imbalance=1.00  2788.8 ms
+           fr: s=2000000 draw 17 ms, allgather 326 ms, select 28 ms, partition 2216 ms
+  round  2: N=139533674 B=27 pivot=1073703088 keep=M -> N=855520 (0.6%) imbalance=1.01  93.8 ms
+           fr: s=1999992 draw 22 ms, allgather 24 ms, select 21 ms, partition 23 ms
+  gathered 855520 elements on rank 0, k=401311
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 2.894 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=2000000 | pivot=frR | rep=1
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.423 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1067254302 keep=M -> N=139533674 (0.7%) imbalance=1.00  861.3 ms
+           fr: s=2000000 draw 17 ms, allgather 42 ms, select 27 ms, partition 493 ms
+  round  2: N=139533674 B=27 pivot=1073704942 keep=M -> N=856677 (0.6%) imbalance=1.01  81.1 ms
+           fr: s=1999992 draw 17 ms, allgather 22 ms, select 28 ms, partition 5 ms
+  gathered 856677 elements on rank 0, k=384340
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 0.962 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=4000000 | pivot=fr | rep=1
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.357 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1069108933 keep=M -> N=99320910 (0.5%) imbalance=1.00  2496.1 ms
+           fr: s=4000000 draw 129 ms, allgather 31 ms, select 55 ms, partition 2080 ms
+  round  2: N=99320910 B=27 pivot=1073721082 keep=M -> N=423149 (0.4%) imbalance=1.01  157.4 ms
+           fr: s=3999993 draw 40 ms, allgather 46 ms, select 48 ms, partition 21 ms
+  gathered 423149 elements on rank 0, k=234515
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 2.660 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=4000000 | pivot=frR | rep=1
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.600 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1069108933 keep=M -> N=99320910 (0.5%) imbalance=1.00  1366.2 ms
+           fr: s=4000000 draw 31 ms, allgather 402 ms, select 55 ms, partition 877 ms
+  round  2: N=99320910 B=27 pivot=1073725286 keep=M -> N=427896 (0.4%) imbalance=1.01  132.7 ms
+           fr: s=3999993 draw 37 ms, allgather 38 ms, select 47 ms, partition 7 ms
+  gathered 427896 elements on rank 0, k=195333
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 1.511 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=8000000 | pivot=fr | rep=1
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.465 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1070180103 keep=M -> N=69152162 (0.3%) imbalance=1.00  3092.3 ms
+           fr: s=8000000 draw 62 ms, allgather 395 ms, select 101 ms, partition 2131 ms
+  round  2: N=69152162 B=27 pivot=1073735273 keep=M -> N=207416 (0.3%) imbalance=1.02  301.4 ms
+           fr: s=7999991 draw 64 ms, allgather 116 ms, select 86 ms, partition 17 ms
+  gathered 207416 elements on rank 0, k=102153
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 3.397 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=8000000 | pivot=frR | rep=1
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.369 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1070180103 keep=M -> N=69152162 (0.3%) imbalance=1.00  1256.4 ms
+           fr: s=8000000 draw 55 ms, allgather 378 ms, select 101 ms, partition 721 ms
+  round  2: N=69152162 B=27 pivot=1073736257 keep=M -> N=206947 (0.3%) imbalance=1.02  276.2 ms
+           fr: s=7999991 draw 51 ms, allgather 117 ms, select 83 ms, partition 8 ms
+  gathered 206947 elements on rank 0, k=93097
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 1.543 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=- | pivot=mom | rep=2
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=mom  k=10000000000  generate=1.515 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1073738662 keep=R -> N=10000070619 (50.0%) imbalance=1.00  6899.5 ms
+  round  2: N=10000070619 B=33 pivot=1610014412 keep=L -> N=4994466273 (49.9%) imbalance=1.00  2965.4 ms
+  round  3: N=4994466273 B=33 pivot=1341935008 keep=L -> N=2497773468 (50.0%) imbalance=1.00  1515.2 ms
+  round  4: N=2497773468 B=31 pivot=1208098654 keep=L -> N=1251329713 (50.1%) imbalance=1.00  719.0 ms
+  round  5: N=1251329713 B=31 pivot=1140983449 keep=L -> N=626240498 (50.0%) imbalance=1.00  362.6 ms
+  round  6: N=626240498 B=29 pivot=1107429943 keep=L -> N=313765576 (50.1%) imbalance=1.00  184.1 ms
+  round  7: N=313765576 B=29 pivot=1090599183 keep=L -> N=157014733 (50.0%) imbalance=1.00  93.2 ms
+  round  8: N=157014733 B=27 pivot=1082185249 keep=L -> N=78662070 (50.1%) imbalance=1.00  50.6 ms
+  round  9: N=78662070 B=27 pivot=1077963944 keep=L -> N=39345711 (50.0%) imbalance=1.00  22.7 ms
+  round 10: N=39345711 B=25 pivot=1075855010 keep=L -> N=19705638 (50.1%) imbalance=1.00  15.5 ms
+  round 11: N=19705638 B=25 pivot=1074797179 keep=L -> N=9858681 (50.0%) imbalance=1.00  5.8 ms
+  round 12: N=9858681 B=23 pivot=1074269533 keep=L -> N=4941884 (50.1%) imbalance=1.00  2.9 ms
+  round 13: N=4941884 B=23 pivot=1074004174 keep=L -> N=2471212 (50.0%) imbalance=1.00  1.6 ms
+  gathered 2471212 elements on rank 0, k=70619
+k-th smallest = 1073746206   (13 rounds, 0 rebalances, 12.864 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=- | pivot=rand | rep=2
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=rand  k=10000000000  generate=1.520 s
+memory per rank: ~4768 MB data + ~0 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1073520244 keep=R -> N=10002103235 (50.0%) imbalance=1.00  2213.2 ms
+  round  2: N=10002103235 B=33 pivot=1637089098 keep=L -> N=5248647895 (52.5%) imbalance=1.00  1126.3 ms
+  round  3: N=5248647895 B=33 pivot=1348805811 keep=L -> N=2563788773 (48.8%) imbalance=1.00  482.1 ms
+  round  4: N=2563788773 B=31 pivot=1205955868 keep=L -> N=1233406899 (48.1%) imbalance=1.00  255.9 ms
+  round  5: N=1233406899 B=31 pivot=1133401531 keep=L -> N=557664047 (45.2%) imbalance=1.00  133.5 ms
+  round  6: N=557664047 B=29 pivot=1099240242 keep=L -> N=239516659 (42.9%) imbalance=1.00  58.8 ms
+  round  7: N=239516659 B=27 pivot=1086449857 keep=L -> N=120408728 (50.3%) imbalance=1.00  24.9 ms
+  round  8: N=120408728 B=27 pivot=1079635972 keep=L -> N=56954781 (47.3%) imbalance=1.00  12.2 ms
+  round  9: N=56954781 B=25 pivot=1076890410 keep=L -> N=31382681 (55.1%) imbalance=1.00  5.2 ms
+  round 10: N=31382681 B=25 pivot=1075305042 keep=L -> N=16619034 (53.0%) imbalance=1.00  3.0 ms
+  round 11: N=16619034 B=23 pivot=1074328255 keep=L -> N=7520343 (45.3%) imbalance=1.00  1.7 ms
+  round 12: N=7520343 B=23 pivot=1073932295 keep=L -> N=3835958 (51.0%) imbalance=1.00  0.9 ms
+  gathered 3835958 elements on rank 0, k=2103235
+k-th smallest = 1073746206   (12 rounds, 0 rebalances, 4.371 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=default | pivot=fr | rep=2
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.427 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1068908230 keep=M -> N=103459416 (0.5%) imbalance=1.00  3073.4 ms
+           fr: s=3684016 draw 29 ms, allgather 341 ms, select 47 ms, partition 2078 ms
+  round  2: N=103459416 B=27 pivot=1073609439 keep=M -> N=2677294 (2.6%) imbalance=1.01  51.8 ms
+           fr: s=110183 draw 2 ms, allgather 14 ms, select 1 ms, partition 22 ms
+  gathered 2677294 elements on rank 0, k=1273658
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 3.152 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=default | pivot=frR | rep=2
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.453 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1068908230 keep=M -> N=103459416 (0.5%) imbalance=1.00  1554.5 ms
+           fr: s=3684016 draw 240 ms, allgather 452 ms, select 50 ms, partition 504 ms
+  round  2: N=103459416 B=27 pivot=1073624743 keep=M -> N=2697164 (2.6%) imbalance=1.01  12.8 ms
+           fr: s=110183 draw 1 ms, allgather 4 ms, select 1 ms, partition 3 ms
+  gathered 2697164 elements on rank 0, k=1130715
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 1.607 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=250000 | pivot=fr | rep=2
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.622 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1055556373 keep=M -> N=383672004 (1.9%) imbalance=1.00  2914.4 ms
+           fr: s=250000 draw 2 ms, allgather 379 ms, select 3 ms, partition 2187 ms
+  round  2: N=383672004 B=29 pivot=1073310268 keep=M -> N=6847856 (1.8%) imbalance=1.00  73.1 ms
+           fr: s=249992 draw 13 ms, allgather 4 ms, select 3 ms, partition 51 ms
+  round  3: N=6847856 B=23 pivot=1073741330 keep=M -> N=110688 (1.6%) imbalance=1.01  9.1 ms
+           fr: s=249991 draw 2 ms, allgather 3 ms, select 3 ms, partition 1 ms
+  gathered 110688 elements on rank 0, k=45715
+k-th smallest = 1073746206   (3 rounds, 0 rebalances, 2.999 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=250000 | pivot=frR | rep=2
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.501 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1055556373 keep=M -> N=383672004 (1.9%) imbalance=1.00  909.5 ms
+           fr: s=250000 draw 2 ms, allgather 314 ms, select 3 ms, partition 498 ms
+  round  2: N=383672004 B=29 pivot=1073412155 keep=M -> N=6881206 (1.8%) imbalance=1.00  40.4 ms
+           fr: s=249992 draw 2 ms, allgather 13 ms, select 2 ms, partition 9 ms
+  round  3: N=6881206 B=23 pivot=1073740313 keep=M -> N=105686 (1.5%) imbalance=1.02  18.3 ms
+           fr: s=249994 draw 1 ms, allgather 9 ms, select 3 ms, partition 0 ms
+  gathered 105686 elements on rank 0, k=55200
+k-th smallest = 1073746206   (3 rounds, 0 rebalances, 0.982 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=500000 | pivot=fr | rep=2
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.503 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1060814932 keep=M -> N=273686846 (1.4%) imbalance=1.00  3076.1 ms
+           fr: s=500000 draw 4 ms, allgather 274 ms, select 6 ms, partition 2108 ms
+  round  2: N=273686846 B=29 pivot=1073548057 keep=M -> N=3409121 (1.2%) imbalance=1.01  97.9 ms
+           fr: s=499994 draw 3 ms, allgather 46 ms, select 7 ms, partition 39 ms
+  gathered 3409121 elements on rank 0, k=1845158
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 3.213 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=500000 | pivot=frR | rep=2
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.442 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1060814932 keep=M -> N=273686846 (1.4%) imbalance=1.00  861.5 ms
+           fr: s=500000 draw 4 ms, allgather 144 ms, select 6 ms, partition 495 ms
+  round  2: N=273686846 B=29 pivot=1073560742 keep=M -> N=3386330 (1.2%) imbalance=1.00  36.4 ms
+           fr: s=499994 draw 3 ms, allgather 12 ms, select 7 ms, partition 9 ms
+  gathered 3386330 elements on rank 0, k=1727037
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 0.949 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=1000000 | pivot=fr | rep=2
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.919 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1065009743 keep=M -> N=195316635 (1.0%) imbalance=1.00  3547.6 ms
+           fr: s=1000000 draw 8 ms, allgather 675 ms, select 10 ms, partition 2855 ms
+  round  2: N=195316635 B=27 pivot=1073649636 keep=M -> N=1700359 (0.9%) imbalance=1.01  82.7 ms
+           fr: s=999992 draw 9 ms, allgather 19 ms, select 12 ms, partition 25 ms
+  gathered 1700359 elements on rank 0, k=899262
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 3.651 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=1000000 | pivot=frR | rep=2
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.660 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1065009743 keep=M -> N=195316635 (1.0%) imbalance=1.00  1462.5 ms
+           fr: s=1000000 draw 8 ms, allgather 566 ms, select 10 ms, partition 875 ms
+  round  2: N=195316635 B=27 pivot=1073635381 keep=M -> N=1717541 (0.9%) imbalance=1.01  61.5 ms
+           fr: s=999992 draw 8 ms, allgather 23 ms, select 13 ms, partition 14 ms
+  gathered 1717541 elements on rank 0, k=1031574
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 1.752 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=2000000 | pivot=fr | rep=2
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.386 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1067254302 keep=M -> N=139533674 (0.7%) imbalance=1.00  2769.8 ms
+           fr: s=2000000 draw 16 ms, allgather 34 ms, select 27 ms, partition 2083 ms
+  round  2: N=139533674 B=27 pivot=1073703088 keep=M -> N=855520 (0.6%) imbalance=1.01  93.5 ms
+           fr: s=1999992 draw 18 ms, allgather 29 ms, select 21 ms, partition 25 ms
+  gathered 855520 elements on rank 0, k=401311
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 2.881 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=2000000 | pivot=frR | rep=2
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.409 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1067254302 keep=M -> N=139533674 (0.7%) imbalance=1.00  874.6 ms
+           fr: s=2000000 draw 17 ms, allgather 50 ms, select 27 ms, partition 497 ms
+  round  2: N=139533674 B=27 pivot=1073704942 keep=M -> N=856677 (0.6%) imbalance=1.01  82.2 ms
+           fr: s=1999992 draw 16 ms, allgather 26 ms, select 28 ms, partition 7 ms
+  gathered 856677 elements on rank 0, k=384340
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 0.968 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=4000000 | pivot=fr | rep=2
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.743 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1069108933 keep=M -> N=99320910 (0.5%) imbalance=1.00  4188.5 ms
+           fr: s=4000000 draw 33 ms, allgather 1358 ms, select 53 ms, partition 2160 ms
+  round  2: N=99320910 B=27 pivot=1073721082 keep=M -> N=423149 (0.4%) imbalance=1.01  166.6 ms
+           fr: s=3999993 draw 32 ms, allgather 57 ms, select 47 ms, partition 20 ms
+  gathered 423149 elements on rank 0, k=234515
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 4.361 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=4000000 | pivot=frR | rep=2
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.562 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1069108933 keep=M -> N=99320910 (0.5%) imbalance=1.00  1427.5 ms
+           fr: s=4000000 draw 29 ms, allgather 535 ms, select 53 ms, partition 499 ms
+  round  2: N=99320910 B=27 pivot=1073725286 keep=M -> N=427896 (0.4%) imbalance=1.01  140.1 ms
+           fr: s=3999993 draw 26 ms, allgather 59 ms, select 47 ms, partition 3 ms
+  gathered 427896 elements on rank 0, k=195333
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 1.576 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=8000000 | pivot=fr | rep=2
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.607 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1070180103 keep=M -> N=69152162 (0.3%) imbalance=1.00  3763.4 ms
+           fr: s=8000000 draw 299 ms, allgather 279 ms, select 105 ms, partition 3048 ms
+  round  2: N=69152162 B=27 pivot=1073735273 keep=M -> N=207416 (0.3%) imbalance=1.02  301.1 ms
+           fr: s=7999991 draw 52 ms, allgather 137 ms, select 90 ms, partition 22 ms
+  gathered 207416 elements on rank 0, k=102153
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 4.068 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=8000000 | pivot=frR | rep=2
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.333 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1070180103 keep=M -> N=69152162 (0.3%) imbalance=1.00  1025.3 ms
+           fr: s=8000000 draw 55 ms, allgather 131 ms, select 101 ms, partition 727 ms
+  round  2: N=69152162 B=27 pivot=1073736257 keep=M -> N=206947 (0.3%) imbalance=1.02  241.2 ms
+           fr: s=7999991 draw 62 ms, allgather 74 ms, select 83 ms, partition 8 ms
+  gathered 206947 elements on rank 0, k=93097
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 1.279 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=- | pivot=mom | rep=3
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=mom  k=10000000000  generate=1.610 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1073738662 keep=R -> N=10000070619 (50.0%) imbalance=1.00  7601.6 ms
+  round  2: N=10000070619 B=33 pivot=1610014412 keep=L -> N=4994466273 (49.9%) imbalance=1.00  3399.0 ms
+  round  3: N=4994466273 B=33 pivot=1341935008 keep=L -> N=2497773468 (50.0%) imbalance=1.00  1773.5 ms
+  round  4: N=2497773468 B=31 pivot=1208098654 keep=L -> N=1251329713 (50.1%) imbalance=1.00  879.2 ms
+  round  5: N=1251329713 B=31 pivot=1140983449 keep=L -> N=626240498 (50.0%) imbalance=1.00  445.1 ms
+  round  6: N=626240498 B=29 pivot=1107429943 keep=L -> N=313765576 (50.1%) imbalance=1.00  250.1 ms
+  round  7: N=313765576 B=29 pivot=1090599183 keep=L -> N=157014733 (50.0%) imbalance=1.00  124.7 ms
+  round  8: N=157014733 B=27 pivot=1082185249 keep=L -> N=78662070 (50.1%) imbalance=1.00  70.8 ms
+  round  9: N=78662070 B=27 pivot=1077963944 keep=L -> N=39345711 (50.0%) imbalance=1.00  39.7 ms
+  round 10: N=39345711 B=25 pivot=1075855010 keep=L -> N=19705638 (50.1%) imbalance=1.00  24.1 ms
+  round 11: N=19705638 B=25 pivot=1074797179 keep=L -> N=9858681 (50.0%) imbalance=1.00  17.1 ms
+  round 12: N=9858681 B=23 pivot=1074269533 keep=L -> N=4941884 (50.1%) imbalance=1.00  17.8 ms
+  round 13: N=4941884 B=23 pivot=1074004174 keep=L -> N=2471212 (50.0%) imbalance=1.00  11.0 ms
+  gathered 2471212 elements on rank 0, k=70619
+k-th smallest = 1073746206   (13 rounds, 0 rebalances, 14.683 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=- | pivot=rand | rep=3
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=rand  k=10000000000  generate=1.645 s
+memory per rank: ~4768 MB data + ~0 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1073520244 keep=R -> N=10002103235 (50.0%) imbalance=1.00  2506.0 ms
+  round  2: N=10002103235 B=33 pivot=1637089098 keep=L -> N=5248647895 (52.5%) imbalance=1.00  1245.7 ms
+  round  3: N=5248647895 B=33 pivot=1348805811 keep=L -> N=2563788773 (48.8%) imbalance=1.00  668.0 ms
+  round  4: N=2563788773 B=31 pivot=1205955868 keep=L -> N=1233406899 (48.1%) imbalance=1.00  362.7 ms
+  round  5: N=1233406899 B=31 pivot=1133401531 keep=L -> N=557664047 (45.2%) imbalance=1.00  165.7 ms
+  round  6: N=557664047 B=29 pivot=1099240242 keep=L -> N=239516659 (42.9%) imbalance=1.00  73.2 ms
+  round  7: N=239516659 B=27 pivot=1086449857 keep=L -> N=120408728 (50.3%) imbalance=1.00  39.3 ms
+  round  8: N=120408728 B=27 pivot=1079635972 keep=L -> N=56954781 (47.3%) imbalance=1.00  23.0 ms
+  round  9: N=56954781 B=25 pivot=1076890410 keep=L -> N=31382681 (55.1%) imbalance=1.00  14.7 ms
+  round 10: N=31382681 B=25 pivot=1075305042 keep=L -> N=16619034 (53.0%) imbalance=1.00  10.2 ms
+  round 11: N=16619034 B=23 pivot=1074328255 keep=L -> N=7520343 (45.3%) imbalance=1.00  8.0 ms
+  round 12: N=7520343 B=23 pivot=1073932295 keep=L -> N=3835958 (51.0%) imbalance=1.00  6.3 ms
+  gathered 3835958 elements on rank 0, k=2103235
+k-th smallest = 1073746206   (12 rounds, 0 rebalances, 5.172 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=default | pivot=fr | rep=3
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.520 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1068908230 keep=M -> N=103459416 (0.5%) imbalance=1.00  3480.1 ms
+           fr: s=3684016 draw 29 ms, allgather 351 ms, select 48 ms, partition 2071 ms
+  round  2: N=103459416 B=27 pivot=1073609439 keep=M -> N=2677294 (2.6%) imbalance=1.01  50.9 ms
+           fr: s=110183 draw 10 ms, allgather 14 ms, select 1 ms, partition 21 ms
+  gathered 2677294 elements on rank 0, k=1273658
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 3.604 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=default | pivot=frR | rep=3
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.384 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1068908230 keep=M -> N=103459416 (0.5%) imbalance=1.00  1185.7 ms
+           fr: s=3684016 draw 26 ms, allgather 352 ms, select 48 ms, partition 727 ms
+  round  2: N=103459416 B=27 pivot=1073624743 keep=M -> N=2697164 (2.6%) imbalance=1.01  22.5 ms
+           fr: s=110183 draw 1 ms, allgather 10 ms, select 2 ms, partition 10 ms
+  gathered 2697164 elements on rank 0, k=1130715
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 1.249 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=250000 | pivot=fr | rep=3
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.769 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1055556373 keep=M -> N=383672004 (1.9%) imbalance=1.00  3671.2 ms
+           fr: s=250000 draw 2 ms, allgather 531 ms, select 3 ms, partition 3113 ms
+  round  2: N=383672004 B=29 pivot=1073310268 keep=M -> N=6847856 (1.8%) imbalance=1.00  96.2 ms
+           fr: s=249992 draw 2 ms, allgather 26 ms, select 3 ms, partition 66 ms
+  round  3: N=6847856 B=23 pivot=1073741330 keep=M -> N=110688 (1.6%) imbalance=1.01  13.6 ms
+           fr: s=249991 draw 1 ms, allgather 3 ms, select 3 ms, partition 6 ms
+  gathered 110688 elements on rank 0, k=45715
+k-th smallest = 1073746206   (3 rounds, 0 rebalances, 3.794 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=250000 | pivot=frR | rep=3
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.549 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1055556373 keep=M -> N=383672004 (1.9%) imbalance=1.00  928.2 ms
+           fr: s=250000 draw 2 ms, allgather 183 ms, select 3 ms, partition 724 ms
+  round  2: N=383672004 B=29 pivot=1073412155 keep=M -> N=6881206 (1.8%) imbalance=1.00  25.8 ms
+           fr: s=249992 draw 2 ms, allgather 5 ms, select 2 ms, partition 9 ms
+  round  3: N=6881206 B=23 pivot=1073740313 keep=M -> N=105686 (1.5%) imbalance=1.02  11.4 ms
+           fr: s=249994 draw 1 ms, allgather 4 ms, select 3 ms, partition 0 ms
+  gathered 105686 elements on rank 0, k=55200
+k-th smallest = 1073746206   (3 rounds, 0 rebalances, 0.974 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=500000 | pivot=fr | rep=3
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.824 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1060814932 keep=M -> N=273686846 (1.4%) imbalance=1.00  3965.8 ms
+           fr: s=500000 draw 4 ms, allgather 866 ms, select 6 ms, partition 3089 ms
+  round  2: N=273686846 B=29 pivot=1073548057 keep=M -> N=3409121 (1.2%) imbalance=1.01  73.9 ms
+           fr: s=499994 draw 4 ms, allgather 14 ms, select 7 ms, partition 48 ms
+  gathered 3409121 elements on rank 0, k=1845158
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 4.083 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=500000 | pivot=frR | rep=3
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.480 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1060814932 keep=M -> N=273686846 (1.4%) imbalance=1.00  798.6 ms
+           fr: s=500000 draw 4 ms, allgather 30 ms, select 6 ms, partition 728 ms
+  round  2: N=273686846 B=29 pivot=1073560742 keep=M -> N=3386330 (1.2%) imbalance=1.00  35.6 ms
+           fr: s=499994 draw 4 ms, allgather 7 ms, select 7 ms, partition 18 ms
+  gathered 3386330 elements on rank 0, k=1727037
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 0.888 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=1000000 | pivot=fr | rep=3
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.778 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1065009743 keep=M -> N=195316635 (1.0%) imbalance=1.00  3809.9 ms
+           fr: s=1000000 draw 9 ms, allgather 1199 ms, select 10 ms, partition 2108 ms
+  round  2: N=195316635 B=27 pivot=1073649636 keep=M -> N=1700359 (0.9%) imbalance=1.01  67.1 ms
+           fr: s=999992 draw 8 ms, allgather 15 ms, select 12 ms, partition 32 ms
+  gathered 1700359 elements on rank 0, k=899262
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 3.899 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=1000000 | pivot=frR | rep=3
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.545 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1065009743 keep=M -> N=195316635 (1.0%) imbalance=1.00  1049.8 ms
+           fr: s=1000000 draw 9 ms, allgather 260 ms, select 10 ms, partition 504 ms
+  round  2: N=195316635 B=27 pivot=1073635381 keep=M -> N=1717541 (0.9%) imbalance=1.01  51.7 ms
+           fr: s=999992 draw 8 ms, allgather 19 ms, select 13 ms, partition 11 ms
+  gathered 1717541 elements on rank 0, k=1031574
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 1.125 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=2000000 | pivot=fr | rep=3
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.751 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1067254302 keep=M -> N=139533674 (0.7%) imbalance=1.00  3564.1 ms
+           fr: s=2000000 draw 15 ms, allgather 796 ms, select 27 ms, partition 2104 ms
+  round  2: N=139533674 B=27 pivot=1073703088 keep=M -> N=855520 (0.6%) imbalance=1.01  89.8 ms
+           fr: s=1999992 draw 14 ms, allgather 26 ms, select 22 ms, partition 28 ms
+  gathered 855520 elements on rank 0, k=401311
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 3.667 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=2000000 | pivot=frR | rep=3
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.424 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1067254302 keep=M -> N=139533674 (0.7%) imbalance=1.00  1488.3 ms
+           fr: s=2000000 draw 19 ms, allgather 755 ms, select 27 ms, partition 508 ms
+  round  2: N=139533674 B=27 pivot=1073704942 keep=M -> N=856677 (0.6%) imbalance=1.01  99.9 ms
+           fr: s=1999992 draw 18 ms, allgather 41 ms, select 30 ms, partition 10 ms
+  gathered 856677 elements on rank 0, k=384340
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 1.607 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=4000000 | pivot=fr | rep=3
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.674 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1069108933 keep=M -> N=99320910 (0.5%) imbalance=1.00  3400.9 ms
+           fr: s=4000000 draw 33 ms, allgather 346 ms, select 53 ms, partition 2097 ms
+  round  2: N=99320910 B=27 pivot=1073721082 keep=M -> N=423149 (0.4%) imbalance=1.01  152.3 ms
+           fr: s=3999993 draw 32 ms, allgather 48 ms, select 47 ms, partition 22 ms
+  gathered 423149 elements on rank 0, k=234515
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 3.561 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=4000000 | pivot=frR | rep=3
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.421 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1069108933 keep=M -> N=99320910 (0.5%) imbalance=1.00  1312.8 ms
+           fr: s=4000000 draw 68 ms, allgather 310 ms, select 55 ms, partition 507 ms
+  round  2: N=99320910 B=27 pivot=1073725286 keep=M -> N=427896 (0.4%) imbalance=1.01  154.5 ms
+           fr: s=3999993 draw 36 ms, allgather 61 ms, select 48 ms, partition 7 ms
+  gathered 427896 elements on rank 0, k=195333
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 1.476 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=8000000 | pivot=fr | rep=3
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.671 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1070180103 keep=M -> N=69152162 (0.3%) imbalance=1.00  3588.4 ms
+           fr: s=8000000 draw 399 ms, allgather 470 ms, select 102 ms, partition 2082 ms
+  round  2: N=69152162 B=27 pivot=1073735273 keep=M -> N=207416 (0.3%) imbalance=1.02  262.0 ms
+           fr: s=7999991 draw 51 ms, allgather 100 ms, select 87 ms, partition 17 ms
+  gathered 207416 elements on rank 0, k=102153
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 3.855 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
+### sample=8000000 | pivot=frR | rep=3
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n14.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n18.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c02-n01.unitn.it: UCX_NET_DEVICES=enp130s0f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n17.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c11-n15.unitn.it: UCX_NET_DEVICES=ens1f0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n03.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n02.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+hpc3-c12-n05.unitn.it: UCX_NET_DEVICES=enp109s0f0np0
+n=20000000000  ranks=16  threads/rank=4  pivot=fr  k=10000000000  generate=1.592 s
+memory per rank: ~4768 MB data + ~136 MB scratch (+ runtime)
+  round  1: N=20000000000 B=35 pivot=1070180103 keep=M -> N=69152162 (0.3%) imbalance=1.00  1814.2 ms
+           fr: s=8000000 draw 58 ms, allgather 439 ms, select 104 ms, partition 507 ms
+  round  2: N=69152162 B=27 pivot=1073736257 keep=M -> N=206947 (0.3%) imbalance=1.02  286.4 ms
+           fr: s=7999991 draw 54 ms, allgather 134 ms, select 83 ms, partition 5 ms
+  gathered 206947 elements on rank 0, k=93097
+k-th smallest = 1073746206   (2 rounds, 0 rebalances, 2.116 s)
+verify (distributed): 9999999996 elements < 1073746206, 10 equal, k=10000000000  -> OK
