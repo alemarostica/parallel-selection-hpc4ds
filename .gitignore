@@ -75,6 +75,7 @@ papers/
 
 # IDE stuff
 .vscode
+.clangd
 
 # Python virtualenv
 .venv/

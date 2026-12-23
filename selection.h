@@ -22,16 +22,16 @@
 
 // DATA STRUCTURE
 
-typedef enum
-{
+typedef enum {
     PIVOT_MOM,
     PIVOT_RANDOM,
     PIVOT_FR,
 } PivotMode;
 
+typedef enum { SRC_MPI_FILE = 0, SRC_FILE_LIST, SRC_GEN_COUNTER } StreamKind;
+
 /* Each rank owns one block of the global array. */
-typedef struct
-{
+typedef struct {
 
     int rank, size;
     int64_t global_n; /* total number of elements in the file */
@@ -40,27 +40,45 @@ typedef struct
     int32_t *data;    /* local block */
 } DistArray;
 
-typedef struct
-{
-
+typedef struct {
     int64_t switch_size;    /* gather when N <= switch_size (0 = default) */
     double rebalance_ratio; /* 0 = never rebalance */
     int verbose;
     PivotMode pivot;
-    int64_t gen_n; /* > 0: number of ints to generate */
-    uint64_t seed; /* generator seed */
-    uint64_t maxv; /* generated values are in [0, maxv) */
-    GenMode mode;  /* random | sorted | reverse */
+    int64_t gen_n;     /* > 0: number of ints to generate */
+    uint64_t seed;     /* generator seed */
+    uint64_t maxv;     /* generated values are in [0, maxv) */
+    GenMode mode;      /* random | sorted | reverse */
     int64_t fr_sample; /* FR sample size in elements (0 = N^(2/3)/2) */
     int fr_readonly;   /* FR round 1: read-only counting pass (-R) */
 } Options;
 
-typedef struct
-{
-
+typedef struct {
     int rounds;
     int rebalances;
 } Stats;
+
+typedef struct {
+
+    StreamKind kind;
+    int rank, size;
+    int64_t global_n;
+    int num_files;
+    const char *const *files;
+    const char *single_path;
+    Options opt;
+    /* Internal cursor state for current pass */
+    int file_idx;
+    MPI_File fh;
+    int64_t file_elems;
+    int64_t file_pos;
+    int64_t global_cursor;
+} StreamReader;
+
+int stream_open_pass(StreamReader *sr);
+int stream_next_chunk(StreamReader *sr, int32_t *dst, int64_t cap,
+                      int64_t *out_n);
+void stream_close_pass(StreamReader *sr);
 
 // WINDOWS
 
@@ -69,9 +87,7 @@ typedef struct
  * lo/hi: nothing is copied. Threads take chunks dynamically, so uneven windows
  * are balanced across threads
  */
-typedef struct
-{
-
+typedef struct {
     int C;
     int64_t
         *start; /* C+1 slice boundaries; the other arrays follow in memory */
@@ -99,6 +115,8 @@ int block_size(int64_t N);
 int32_t pivot_mom(int32_t *data, Windows *w, int B, int32_t *scratch);
 int32_t pivot_random(const int32_t *data, const Windows *w, uint64_t *rng);
 int32_t weighted_median(const int64_t *vw, int *order, int p, int64_t N);
-void fr_bounds(const int32_t *data, const Windows *w, const int64_t *counts, int64_t N, int64_t k, int p, int me, uint64_t *rng, int64_t s_req, double *tm, int32_t *u, int32_t *v);
+void fr_bounds(const int32_t *data, const Windows *w, const int64_t *counts,
+               int64_t N, int64_t k, int p, int me, uint64_t *rng,
+               int64_t s_req, double *tm, int32_t *u, int32_t *v);
 
 #endif
